@@ -1,0 +1,131 @@
+/* ======== RESET BÁSICO ======== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #7883fba3;
+    color: #2d2d2d;
+    line-height: 1.6;
+  }
+  
+  /* ======== MENU ======== */
+  #all {
+    width: 100%;
+    background: linear-gradient(90deg, #3636bbb0, #5954f5d3, #7883fbd0, #7677c9d8);
+    padding: 15px 0;
+    text-align: center;
+    border-bottom: 4px solid #1e1c7a;
+  }
+  
+  ul.menu {
+    list-style: none;
+  }
+  
+  ul.menu li {
+    display: inline-block;
+    margin: 0 10px;
+  }
+  
+  ul.menu li a {
+    background-color: #abb3fcc6;
+    color: #1c1c7a;
+    padding: 8px 18px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  
+  ul.menu li a:hover {
+    background-color: #453e7ca3;
+    color: #fff;
+  }
+
+  /* ======== TÍTULOS ======== */
+  h1 {
+    text-align: center;
+    color: #1c1c7a;
+    margin: 20px 0;
+    font-size: 2.2em;
+  }
+  
+  /* ======== PARÁGRAFOS ======== */
+  p.justify {
+    text-align: justify;
+    color: #4b2e46;
+    font-size: 18px;
+    margin: 20px auto;
+    width: 80%;
+    max-width: 800px;
+  }
+
+  /* ======== IMAGENS ======== */
+  div img {
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* ======== FORMULÁRIO ======== */
+  form {
+    background-color: #0015ff2a;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 500px;
+    margin: 20px auto;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  }
+  
+  form input, form textarea, form select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #a6a3d6;
+    border-radius: 8px;
+    font-size: 15px;
+  }
+  
+  form input[type="submit"], button {
+    background: linear-gradient(90deg, #1d00fb, #1d00fba0);
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+  }
+  
+  form input[type="submit"]:hover, button:hover {
+    background: #3639de;
+  }
+  
+  /* ======== RODAPÉ ======== */
+  footer {
+    background: #959dfa;
+    color: #1c1c7a;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 14px;
+    border-top: 4px solid #1e1c7a;
+  }
+  
+  footer img {
+    margin-top: 0px;
+  }
+  
+  /* ======== RESPONSIVIDADE ======== */
+  @media (max-width: 768px) {
+    ul.menu li {
+      display: block;
+      margin: 10px 0;
+    }
+  
+    p.justify, ul {
+      width: 90%;
+    }
+  }
+  
